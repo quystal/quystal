@@ -1,4 +1,6 @@
 ## Hi there 👋
+## i am quyst
+## a student whose major is IT
 
 <!--
 **quystal/quystal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
